@@ -1,0 +1,77 @@
+# Build trees and binaries
+host/build/
+build/
+loader-spike/build/
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+
+# Logs, temporary files and caches
+*.log
+*-run-*/
+runtime-logs/
+*.tmp
+*.temp
+*~
+.cache/
+__pycache__/
+*.pyc
+*.stdout
+*.err
+work/
+work-*/
+cwd-*/
+mods-*/
+t-*/
+
+# Local configuration, saves and user profiles (NEVER commit)
+*.ini
+loader-spike/run/
+loader-spike/profiles/
+**/data.fm*
+**/FIREBASE_*
+
+# Local secrets and editor/agent state (NEVER commit)
+.env
+.env/
+.claude/
+.vscode/
+
+# Original game files, ANGLE binaries, extracted/captured assets and test dumps (NEVER commit)
+loader-spike/assets/
+loader-spike/angle/
+loader-spike/logs/
+loader-spike/PUT GAME FILES HERE/*
+!loader-spike/PUT GAME FILES HERE/README.txt
+host/tests/
+host/preserved/
+host/arsenal-unit-config-*/
+inspector/evidence/
+inspector/assets/
+inspector/build-*/
+original game screenshots/
+intro/png sequence/
+remaster/remastered_assets/
+remaster/pilot-*/
+*.apk
+*.obb
+*.so
+*.ktx
+*.fmb2
+*.gbf
+*.pkl
+*.bmp
+*.wav
+*.ogg
+*.zip
+
+build/
+logs/
+profiles/
+*.apk
+*.obb
+*.zip
