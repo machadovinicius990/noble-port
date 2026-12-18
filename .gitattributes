@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.sha256 -text
+*.png binary
+*.ico binary
+*.zip binary
