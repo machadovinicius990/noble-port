@@ -58,14 +58,14 @@ Este é um projeto de fã, não oficial e sem fins lucrativos. Ele não é afili
 
 Este projeto não contém, não distribui e não inclui nenhum arquivo do jogo, e não contém cheats nem modificações de jogabilidade. Para usá-lo, você precisa ter uma cópia legítima do jogo, obtida por você, e colocar os arquivos dele na pasta indicada. Este projeto não serve para pirataria nem a incentiva.
 
-O código original deste projeto está dedicado ao domínio público sob a Unlicense. Isso não se aplica ao jogo nem aos componentes de terceiros, que mantêm suas próprias licenças, listadas em [`THIRD_PARTY_NOTICES.md`](loader-spike/THIRD_PARTY_NOTICES.md). Entre eles está o ANGLE (Google), distribuído sob licença BSD.
+O código original deste projeto está dedicado ao domínio público sob a CC0 1.0 Universal (CC0-1.0). Isso não se aplica ao jogo nem aos componentes de terceiros, que mantêm suas próprias licenças, listadas em [`THIRD_PARTY_NOTICES.md`](loader-spike/THIRD_PARTY_NOTICES.md). Entre eles está o ANGLE (Google), distribuído sob licença BSD.
 
 O software é fornecido "como está", sem garantia de qualquer tipo. Você o usa por sua conta e risco.
 
 ## Créditos e licença
 
-- **Noble Port — criado por Menom of Sparta**, com o código deste projeto distribuído sob a **Unlicense** (domínio público, sem exigência de atribuição; ver [`LICENSE`](LICENSE)).
-- O jogo *Noblemen: 1896*, seus arquivos, APKs e marca pertencem à **Foursaken Media** e **NÃO** são cobertos pela Unlicense.
+- **Noble Port — criado por Menom of Sparta**, com o código deste projeto distribuído sob a **CC0 1.0 Universal** (domínio público, sem exigência de atribuição; ver [`LICENSE`](LICENSE)).
+- O jogo *Noblemen: 1896*, seus arquivos, APKs e marca pertencem à **Foursaken Media** e **NÃO** são cobertos pela CC0-1.0.
 - Este projeto não é afiliado nem endossado pela Foursaken Media.
 - Este projeto não inclui arquivos do jogo. É necessário possuir uma cópia legítima de *Noblemen: 1896* para utilizá-lo.
 - Os componentes de terceiros mantêm suas próprias licenças — entre eles **ANGLE** (BSD) e **astc-encoder** (Apache 2.0) — conforme [`THIRD_PARTY_NOTICES.md`](loader-spike/THIRD_PARTY_NOTICES.md).
